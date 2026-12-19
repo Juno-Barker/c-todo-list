@@ -1,0 +1,11 @@
+Menu needs 3 options, add to list, remove from list, read list
+
+toDoList.txt
+
+Read from the file on start up and creates an array 
+
+Adding to the list appends it
+
+Removing pops which ever item is to be removed
+
+Then the file is written to when the program is closed
