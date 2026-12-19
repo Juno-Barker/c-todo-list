@@ -6,7 +6,7 @@ char mainMenu(){
 	//Var used to store user input
 	char userInput;
 
-	printf("Do you want to [A]dd to the list, [T]ick off from the list or [V] the list?\n");
+	printf("Do you want to [A]dd to the list, [T]ick off from the list, [V]eiw the listor [W]ipe the list?\n");
 
 	//Scan that bitch
 	scanf("%c", &userInput);

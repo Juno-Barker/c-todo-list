@@ -1,3 +1,5 @@
+Notes I created will making this. Doesn't really need to be on the git page but why not lol
+
 Menu needs 3 options, add to list, remove from list, read list
 
 toDoList.txt
