@@ -48,7 +48,7 @@ void getUserInput(char *buffer, size_t size){
 
 	char temp;
 
-	printf("Press Enter and the enter item to add\n");
+	printf("Enter item\n");
 	scanf("%c\n", &temp);
 	
 	
@@ -58,7 +58,7 @@ void getUserInput(char *buffer, size_t size){
 	if (fgets(buffer, size, stdin) != NULL) {
 		buffer[strcspn(buffer, "\n")] = '\0';
 
-	}	
+	}
 
 }
 
@@ -82,6 +82,27 @@ void printListBulletPoints(struct Node *node){
 	}	
 }
 
+//Input is the first elemeant of the array and the item to find
+int linearSearch(struct Node *node, char item[itemSize]){
+	//Suck my nuts C
+	int currentIndex = 0;
+
+	struct Node *curr = node;
+
+	
+	while ((curr != NULL)){
+		printf("%d", currentIndex);
+
+		if (strcmp(curr->data,item) == 0){
+			return currentIndex;
+			
+		}
+		currentIndex++;
+		curr = curr->next;
+	}
+	//1024 is the error code for if the item is not found
+	return 1024;
+}
 
 char mainMenu(){
 	
@@ -111,9 +132,26 @@ int main(){
 
 			//Stores the output of get input string in user input string
 			getUserInput(userInputString, sizeof(userInputString));
+			
+			//Calls the append function
 			append (&head, userInputString);
 			printListBulletPoints(head);
 		}
+		if (userInput == 'T'){
+			int indexOfItem;
+			
+			char userInputString[itemSize];
+	
+			getUserInput(userInputString, sizeof(userInputString));
+			
+			printf("Test 1\n");
+		
+			indexOfItem = linearSearch(head, userInputString);
+
+			printf("%d", indexOfItem);
+		
+		}
+
 		if (userInput == 'E'){return 0;}	
 	}
 	return 0;
