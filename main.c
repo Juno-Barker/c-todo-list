@@ -106,15 +106,12 @@ int main(){
 	while (running){
 		userInput = mainMenu();
 		if (userInput == 'A'){
-
-			printf("Test 1\n");
+			//Makes an empty char array
 			char userInputString[itemSize];
-			getUserInput(userInputString, sizeof(userInputString));
 
-			printf("%s\n", userInputString);
-			printf("Test 2\n");
+			//Stores the output of get input string in user input string
+			getUserInput(userInputString, sizeof(userInputString));
 			append (&head, userInputString);
-			printf("Test 3\n");
 			printListBulletPoints(head);
 		}
 		if (userInput == 'E'){return 0;}	
