@@ -117,6 +117,13 @@ char mainMenu(){
 	return userInput;
 }
 
+char saveFileMenu(){
+	char userInput;
+
+	printf("Do you want to save this list? [Y] or [N]\n");
+
+}
+
 int main(){
 
 	struct Node* head = NULL;
@@ -152,9 +159,14 @@ int main(){
 		
 		}
 
-		if (userInput == 'E'){return 0;}	
+		if (userInput == 'E'){
+		
+			
+
+			return 0;
+		}	
 	}
-	return 0;
+	
 }
 
 
