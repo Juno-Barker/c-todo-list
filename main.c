@@ -93,10 +93,13 @@ int linearSearch(struct Node *node, char item[itemSize]){
 	while ((curr != NULL)){
 		printf("%d", currentIndex);
 
+		//Compares the current data and the item being searched for
 		if (strcmp(curr->data,item) == 0){
+			//Return the index of the item
 			return currentIndex;
 			
 		}
+		//Iterate current index and then go to the next item in the list
 		currentIndex++;
 		curr = curr->next;
 	}
@@ -145,18 +148,18 @@ int main(){
 			printListBulletPoints(head);
 		}
 		if (userInput == 'T'){
+			//Make empty vars for stuff
 			int indexOfItem;
 			
 			char userInputString[itemSize];
 	
+			//Get the user input
 			getUserInput(userInputString, sizeof(userInputString));
 			
-			printf("Test 1\n");
-		
+			//Find the index of the item
 			indexOfItem = linearSearch(head, userInputString);
 
-			printf("%d", indexOfItem);
-		
+			
 		}
 
 		if (userInput == 'E'){
